@@ -1,0 +1,33 @@
+{
+  "dataset": "quora",
+  "source": {
+    "official_dataset_root": "/Users/alexia/Desktop/aia/ragbenchmark/BeIR_beir/quora",
+    "corpus_sha256": "e2586c8e2f09c994a03d8e77842072b0f67f6f48403768be745157579d74aae4",
+    "queries_sha256": "760e53709ef5ae73e82a3a651111c49dfb837b3a2f803559b79246b57187a14b"
+  },
+  "packaging": {
+    "github_safe": true,
+    "single_file_limit_strategy": "direct copy; all official files are below GitHub's 100MB limit"
+  },
+  "data": {
+    "query_count": 15000,
+    "normalized_query_count": 15000,
+    "default_eval_split": "test"
+  },
+  "qrels": {
+    "dev": {
+      "rows": 7626,
+      "queries": 5000
+    },
+    "test": {
+      "rows": 15675,
+      "queries": 10000
+    }
+  },
+  "corpus": {
+    "row_count": 522931,
+    "bytes": 63335960,
+    "sha256": "e2586c8e2f09c994a03d8e77842072b0f67f6f48403768be745157579d74aae4"
+  },
+  "official_compare_note": "This package preserves the official BEIR Quora files byte-for-byte and is suitable for full-corpus document-level evaluation."
+}
